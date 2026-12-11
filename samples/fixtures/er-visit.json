@@ -1,0 +1,36 @@
+{
+  "readable": true,
+  "documentType": "itemized_bill",
+  "isItemized": true,
+  "providerName": "Riverbend Regional Medical Center",
+  "providerAddress": "Patient Financial Services, 1200 Riverbend Pkwy, Columbus, OH 43215",
+  "insurerName": "Blue Harbor Health Plan",
+  "insurerAddress": null,
+  "accountNumber": "RRMC-00482913",
+  "claimNumber": null,
+  "dateOfService": "09/14/2026",
+  "statementDate": "10/30/2026",
+  "denialDate": null,
+  "totals": { "billed": 4707.0, "insurancePaid": 1627.0, "adjustments": 1980.0, "patientOwes": 1100.0 },
+  "lineItems": [
+    { "date": "09/14/2026", "code": "99285", "description": "ED VISIT HIGH COMPLEXITY LVL 5", "quantity": 1, "amount": 2840.0, "plainEnglish": "The emergency room visit itself, billed at the highest of five levels of complexity." },
+    { "date": "09/14/2026", "code": "85025", "description": "CBC W/AUTO DIFF", "quantity": 1, "amount": 186.0, "plainEnglish": "A complete blood count, a common blood test that checks your red cells, white cells and platelets." },
+    { "date": "09/14/2026", "code": "85025", "description": "CBC W/AUTO DIFF", "quantity": 1, "amount": 186.0, "plainEnglish": "The same complete blood count test, listed a second time." },
+    { "date": "09/14/2026", "code": "80053", "description": "COMPREHENSIVE METABOLIC PANEL", "quantity": 1, "amount": 312.0, "plainEnglish": "A group of 14 blood tests that check things like blood sugar, kidney and liver function." },
+    { "date": "09/14/2026", "code": "82947", "description": "GLUCOSE QUANT BLOOD", "quantity": 1, "amount": 64.0, "plainEnglish": "A blood sugar test." },
+    { "date": "09/14/2026", "code": "84132", "description": "POTASSIUM SERUM", "quantity": 1, "amount": 58.0, "plainEnglish": "A test of the potassium level in your blood." },
+    { "date": "09/14/2026", "code": "71046", "description": "XR CHEST 2 VIEWS", "quantity": 1, "amount": 498.0, "plainEnglish": "A chest X-ray taken from two angles." },
+    { "date": "09/14/2026", "code": "J1885", "description": "KETOROLAC TROMETHAMINE INJ 15MG", "quantity": 1, "amount": 42.0, "plainEnglish": "A shot of ketorolac, an anti-inflammatory pain medicine." },
+    { "date": "09/14/2026", "code": "96374", "description": "THER/PROPH/DIAG INJ IV PUSH", "quantity": 1, "amount": 356.0, "plainEnglish": "The fee for giving a medicine directly into a vein through an IV." },
+    { "date": "09/14/2026", "code": "E0114", "description": "CRUTCHES UNDERARM PAIR", "quantity": 1, "amount": 165.0, "plainEnglish": "A pair of underarm crutches." }
+  ],
+  "context": { "emergency": true, "outOfNetworkProvider": false, "inNetworkFacility": true, "insuranceApplied": true },
+  "denial": null,
+  "aiFlags": [
+    { "type": "duplicate_charge", "title": "Blood count billed twice", "explanation": "The same blood test appears twice on the same day.", "lineItemIndexes": [1, 2], "confidence": "high", "estimatedImpact": 186.0 },
+    { "type": "upcoding", "title": "Emergency visit may be billed at too high a level", "explanation": "Level 5 is the highest ER level, meant for the most serious and complex visits. Your visit included a few basic tests, one X-ray and one pain shot, which looks more like a level 3 or 4 visit. It's worth asking the hospital to review the level.", "lineItemIndexes": [0], "confidence": "medium", "estimatedImpact": 600.0 },
+    { "type": "service_not_received", "title": "Crutches on a chest-pain visit", "explanation": "This visit looks like it was for chest symptoms, so crutches are unexpected. If you didn't get crutches, ask for this charge to be removed.", "lineItemIndexes": [9], "confidence": "low", "estimatedImpact": 165.0 }
+  ],
+  "summary": "This is an itemized bill from Riverbend Regional Medical Center for an emergency room visit on September 14, 2026. Your insurance has already paid part of it and applied a discount, leaving $1,100.00 for you to pay. A few charges look worth questioning before you pay.",
+  "uncertainty": { "unsure": false, "reasons": [] }
+}

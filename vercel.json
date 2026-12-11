@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/cron/purge", "schedule": "0 4 * * *" },
+    { "path": "/api/cron/reminders", "schedule": "0 15 * * *" }
+  ]
+}
