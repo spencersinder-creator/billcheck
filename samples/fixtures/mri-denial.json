@@ -1,0 +1,28 @@
+{
+  "readable": true,
+  "documentType": "denial_letter",
+  "isItemized": false,
+  "providerName": "Northgate Imaging Center",
+  "providerAddress": null,
+  "insurerName": "Keystone Mutual Health",
+  "insurerAddress": "Attn: Member Appeals, PO Box 4410, Harrisburg, PA 17105",
+  "accountNumber": "KMH-55120387",
+  "claimNumber": "C2026-118-40733",
+  "dateOfService": "10/03/2026",
+  "statementDate": "10/20/2026",
+  "denialDate": "2026-10-20",
+  "totals": { "billed": 2150.0, "insurancePaid": 0, "adjustments": 0, "patientOwes": 2150.0 },
+  "lineItems": [
+    { "date": "10/03/2026", "code": "72148", "description": "MRI LUMBAR SPINE W/O CONTRAST", "quantity": 1, "amount": 2150.0, "plainEnglish": "An MRI scan of your lower back, done without contrast dye." }
+  ],
+  "context": { "emergency": false, "outOfNetworkProvider": false, "inNetworkFacility": true, "insuranceApplied": false },
+  "denial": {
+    "reason": "Not medically necessary. Records do not show 6 weeks of conservative therapy before advanced imaging.",
+    "plainEnglish": "Your insurer says they won't pay for the MRI because your records don't show that you tried other treatments, like physical therapy or medication, for six weeks first.",
+    "category": "medical_necessity",
+    "deniedAmount": 2150.0
+  },
+  "aiFlags": [],
+  "summary": "This is a letter from Keystone Mutual Health denying coverage for a lower-back MRI on October 3, 2026. They say it wasn't medically necessary because your records don't show six weeks of other treatment first. Denials like this are often reversed when your doctor sends records or a letter explaining why the MRI was needed.",
+  "uncertainty": { "unsure": false, "reasons": [] }
+}

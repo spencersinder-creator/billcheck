@@ -1,0 +1,25 @@
+{
+  "readable": true,
+  "documentType": "summary_bill",
+  "isItemized": false,
+  "providerName": "Summit Anesthesia Partners",
+  "providerAddress": "PO Box 77120, Denver, CO 80217",
+  "insurerName": "Cascade Employer Health Plan",
+  "insurerAddress": null,
+  "accountNumber": "SAP-7731-0094",
+  "claimNumber": null,
+  "dateOfService": "08/02/2026",
+  "statementDate": "10/12/2026",
+  "denialDate": null,
+  "totals": { "billed": 3200.0, "insurancePaid": 850.0, "adjustments": 0, "patientOwes": 2350.0 },
+  "lineItems": [
+    { "date": "08/02/2026", "code": null, "description": "Professional anesthesia services - Lakeside Surgical Center", "quantity": 1, "amount": 3200.0, "plainEnglish": "The anesthesiologist's fee for keeping you asleep and comfortable during your surgery." }
+  ],
+  "context": { "emergency": false, "outOfNetworkProvider": true, "inNetworkFacility": true, "insuranceApplied": true },
+  "denial": null,
+  "aiFlags": [
+    { "type": "balance_billing", "title": "Out-of-network anesthesia at an in-network surgery center", "explanation": "The statement says this anesthesia group is out of network, but the surgery was at an in-network center. That's the situation the No Surprises Act was written for.", "lineItemIndexes": [], "confidence": "medium", "estimatedImpact": 2350.0 }
+  ],
+  "summary": "This is a summary statement from Summit Anesthesia Partners for anesthesia during your surgery at Lakeside Surgical Center on August 2, 2026. Your insurance paid $850.00 and the group is billing you the remaining $2,350.00 because it is out of your plan's network. It doesn't list individual services.",
+  "uncertainty": { "unsure": false, "reasons": [] }
+}
